@@ -1,0 +1,14 @@
+C:\4Mgr2\konsola\bin\Debug\net9.0\konsola.exe
+C:\4Mgr2\konsola\bin\Debug\net9.0\konsola.deps.json
+C:\4Mgr2\konsola\bin\Debug\net9.0\konsola.runtimeconfig.json
+C:\4Mgr2\konsola\bin\Debug\net9.0\konsola.dll
+C:\4Mgr2\konsola\bin\Debug\net9.0\konsola.pdb
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.GeneratedMSBuildEditorConfig.editorconfig
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.AssemblyInfoInputs.cache
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.AssemblyInfo.cs
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.csproj.CoreCompileInputs.cache
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.dll
+C:\4Mgr2\konsola\obj\Debug\net9.0\refint\konsola.dll
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.pdb
+C:\4Mgr2\konsola\obj\Debug\net9.0\konsola.genruntimeconfig.cache
+C:\4Mgr2\konsola\obj\Debug\net9.0\ref\konsola.dll

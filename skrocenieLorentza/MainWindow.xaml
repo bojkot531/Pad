@@ -1,0 +1,21 @@
+﻿<Window x:Class="skrocenieLorentza.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:skrocenieLorentza"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="0,0,0,3">
+        <Button x:Name="buttonWynik" Content="Wynik" HorizontalAlignment="Left" Margin="490,316,0,0" VerticalAlignment="Top" Height="64" Width="164" Click="buttonWynik_Click"/>
+        <TextBox x:Name="predkosc" HorizontalAlignment="Left" Margin="76,61,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="143" Height="38"/>
+        <TextBox x:Name="predkosc2" HorizontalAlignment="Left" Margin="76,134,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="143" Height="38"/>
+        <TextBox x:Name="dlugosc" HorizontalAlignment="Left" Margin="76,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="143" Height="38"/>
+        <TextBox x:Name="wynik" HorizontalAlignment="Left" Margin="490,217,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="164" Height="53"/>
+        <TextBlock HorizontalAlignment="Left" Margin="247,65,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="30" Width="66" Text="Km/s" FontSize="20"/>
+        <TextBlock HorizontalAlignment="Left" Margin="247,142,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="30" Width="66" Text="Km/s" FontSize="20"/>
+        <TextBlock HorizontalAlignment="Left" Margin="247,206,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="30" Width="139" Text="Długość (metr)" FontSize="20"/>
+        <TextBox x:Name="wynik2" HorizontalAlignment="Left" Margin="490,142,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="164" Height="59"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,18 @@
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\MainWindow.baml
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\App.g.cs
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR_MarkupCompile.cache
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.g.resources
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.GeneratedMSBuildEditorConfig.editorconfig
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.AssemblyInfoInputs.cache
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.AssemblyInfo.cs
+C:\4Mgr2\skibidi zadanie 2 CALCATOR\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.csproj.CoreCompileInputs.cache
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\MainWindow.baml
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\App.g.cs
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR_MarkupCompile.cache
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.g.resources
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.GeneratedMSBuildEditorConfig.editorconfig
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.AssemblyInfoInputs.cache
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.AssemblyInfo.cs
+C:\4Mgr2\calculator\obj\Debug\net9.0-windows\skibidi zadanie 2 CALCATOR.csproj.CoreCompileInputs.cache
